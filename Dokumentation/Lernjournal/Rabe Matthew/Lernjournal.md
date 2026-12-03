@@ -2,7 +2,7 @@
 
 ## 13.11.2026
 
-## Positiv
+### Positiv
 
 Ich habe schnell eine Gruppe gefunden und mit ihr sofort begonnen, das initiale Setup zu planen.
 
@@ -10,6 +10,24 @@ Wir haben bereits das Haupt-Repository erstellt und Platzhalter für Dokumentati
 
 Es war recht interessant zu erfahren, was sonst noch zum Umfang von DevOps gehört, insbesondere die Themen Kultur und Teamarbeit. Allerdings habe ich keine neuen Erkenntnisse gewonnen, die ich nicht bereits aus meiner Arbeit und dem bisherigen Unterricht kannte.
 
-## Negativ
+### Negativ
 
 Ich habe die Projektbeschreibung ([Projekt 4: Ticketsystem](../../../.claude/Projekt4_Ticketsystem.md)) erst gegen Ende der Lektion gelesen und dabei gemerkt, dass in diesem Projekt eine Microservice-Architektur verwendet wird. Das ist zwar nicht grundsätzlich schlecht, da wir uns noch in der initialen Setup-Phase befinden und beim nächsten Mal Anpassungen vornehmen können. Trotzdem hätte ich das früher ansprechen sollen, damit wir das Repository und weitere Repos entsprechend hätten vorbereiten können.
+
+## 27.11.2026
+
+### Positiv
+
+Am zweiten Tag habe ich mehr über andere Aspekte von DevOps erfahren, insbesondere über die Kultur und das Team. Die Einweisung in die CALMS- und „Three Ways“-Prinzipien war sehr aufschlussreich, da sie mir die Bedeutung von Transparenz und Zusammenarbeit zwischen Teams und Teammitgliedern viel deutlicher vor Augen geführt hat.
+
+Das Team hat sich mittlerweile besser an den GitHub-Flow (Issues, Branches, Pull Requests) gewöhnt, und wir verfügen über ein einfaches, übersichtliches System, wie Issues zu bearbeiten sind und wer die aus diesen Issues resultierenden Pull Requests prüfen soll.
+
+Ich persönlich habe die Vorgehensweise und den Ort, an dem wir alle im Projekt verwendeten KI-Prompts dokumentieren, überarbeitet und eine Vorlage für das Team erstellt. Anschließend haben Tristan und ich das Lösungsdokument für T1 verfasst und es vor 20:00 Uhr zusammengeführt.
+
+### Negativ
+
+Leider gingen wir davon aus, dass jedes Teammitglied seine eigene Kopie der Dokumente T1 und T2 erstellen müsse, wodurch wir während des Unterrichts viel Zeit damit verloren haben, das Material durchzuarbeiten. Erst später konnten wir dies mit dem Lehrer klären; daraufhin teilten wir die Arbeit untereinander auf, um sie zu erledigen. Da wir nicht genug Zeit hatten, um sie während des Unterrichts fertigzustellen, mussten wir um zusätzliche Zeit bitten, um sie noch vor Ende des Tages abzuschliessen.
+
+## Fazit
+
+Wir müssen die Aufgaben klar verteilen und früh bestimmen, wer ist für welche Aufgabe verantwortlich, da es gibt viel zu tun and viel zu lernen. Das würde uns ganz klar am Schluss der Tag mit unserer Meeting.
