@@ -20,3 +20,17 @@ Mir ist aufgefallen, dass unser Team uns auf Anhieb gut verstand und wir recht s
 ### Negatives
 
 Die Klasse hatte sehr lange gebraucht, Teams zu bilden was fast dazu geführt hätte, dass auch unser Team aufgeteilt und alle Teams zufällig gemischt werden. Zum Glück konnte dann eine Lösung gefunden werden und wir konnten in unserem Team bleiben.
+
+### Zusammenfassung
+
+Heute arbeiteten wir an den Theorie-Aufgaben T1 und T2.
+
+### Gelerntes
+
+
+
+### Positives
+
+
+
+### Negatives
