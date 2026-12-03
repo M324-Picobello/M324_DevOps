@@ -2,7 +2,8 @@
 
 ## Theorieinhalte
 
-
+[T1-DevOps-Kultur](Theorie/T1-DevOps-Kultur.md)
+[T2-DevOps-Prozesse](Theorie/T2.md)
 
 ## Themenblöcke
 
