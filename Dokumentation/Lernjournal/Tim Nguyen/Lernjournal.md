@@ -20,33 +20,34 @@ Ich werde mal Fragen was die Naming Convention von unseren Branches sind da die 
 ## 27.11.2026
 
 ### Heutiges Thema
-DevOps Kultur 
+DevOps-Kultur
 - CALMS
 - The Three Ways
 
-### Aktivitäten 
-Lesen T1
+### Aktivitäten
+Lesen von T1
 
 ### Gelerntes
-Um schnelle Deployments zu ermöglichen mussen alle Fehler Akzeptieren, dieser Aspekt hat mich überrascht da man in der Business Welt alles Perfekt haben will. 
+Für schnelle Deployments muss man Fehler akzeptieren. Es sollte erlaubt sein, Fehler zu machen. Das hat mich überrascht, weil in der Businesswelt sonst alles perfekt sein soll.
 
-Grösse der Anderungen anpassen, lieber viele realeases deploments und klinere änderungen anstatt ein grosses über längere zeitraum da unvorhergesehene progbleme passieren können.
+Ausserdem sollte man die Grösse der Deployments anpassen. Besser sind viele Releases mit kleineren Änderungen als ein grosses Deployment, das über einen längeren Zeitraum entstanden ist. Bei grossen Deployments treten eher unvorhergesehene Probleme auf.
+
+### Parallelen
+In meinem Betrieb haben einige Personen die Unit-Tests bei Deployments auskommentiert weil es sonst nicht die changes akzeptiert. Die Kommunikation hat gefehlt.
+
+### Verbesserungen / Ideen für die Firma
+- Wege finden, wie man Mitarbeitende ermutigt, laufend Verbesserungen anzustossen.
+- Zeiten messen: wie lange es bis zum Deployment auf Prod dauert und wie lange es vom Kundenfeedback bis zum Deployment dauert. So sieht man, ob unser Prozess effektiv ist und wo es Probleme gibt.
+- Deployments kleiner halten.
+
+### Reflexion zur Gruppenarbeit
+Bei T1 und T2 waren wir ineffizient. Wir haben den Auftrag falsch verstanden und die Arbeit zu spät aufgeteilt. Deshalb mussten wir den Rest am Abend noch fertig machen. Ausserdem haben wir mehr an den Verbesserungen vom letzten Mal gearbeitet als am eigentlichen Auftrag. Wir haben auch nicht miteinander gesprochen, und alle haben das ganze T1 gelesen.
+
+Nächstes Mal würde ich den Auftrag zuerst im Team anschauen und die Arbeit von Anfang an aufteilen. Alle Aufträge sind in der Unterrichtszeit gut machbar, aber wir müssen anders aufteilen und anders vorgehen. Es zeigt sich, dass man auch im vierten Lehrjahr eine einfache Aufgabe nicht schafft, wenn das nicht stimmt.
 
 
-Claude Chat
 
-
-
-
-### Parralelle
-Bei mir haben Personen die Unit test rausgenommen bei Deployments. Kommuniktion nicht vorhanden.
-
-### Verbesserung / Ideen für Firma 
-Möglichkeiten finden leute zu ermutigen kontinuerliche Verbesserungen zu bewirken.
-Zeitmessen für deployment zu prod und von kundenfeedback zu deployment. Kein Shamgefühl vor langsamen Fortschritt.
-
-
-Begriffe: gelernt
+### Begriffe gelernt:
 Lead Time
 Dora-Metriken
-WIP-Limite, Work In Progress-Limite
+WIP-Limite (Work In Progress-Limite)
