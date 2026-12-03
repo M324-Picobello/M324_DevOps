@@ -26,3 +26,17 @@ Negativ: Ich konnte bisher keine grossen Aufgaben übernehmen, was aber primär 
 | Aufgabe | Status | Beschreibung | Benötigte Zeit |
 | --- | --- | --- | --- |
 | Ausfall | Done | Ausfall wegen Lehrerkonferenz (garantiert nicht, weil gestern GTA 6 erschienen ist und heute die Welt untergeht) | 0h |
+
+# Tag 3 27.11.2026
+| Aufgabe | Status | Beschreibung | Benötigte Zeit |
+| --- | --- | --- | --- |
+| Feedback | Done | Wir haben als Team gemeinsam an den Baustellen gearbeitet, auf die uns das Feedback aufmerksam gemacht hat. Zusätzlich habe ich einige Links repariert, die merkwürdigerweise aus Forward und Backward Slashes bestanden. | 30min |
+| [T1 DevOps-Kultur](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/T1_Theorie_DevOps_Kultur/) | Done | Wir haben den Fehler gemacht, dass wir einfach von unserer Annahme ausgegangen sind, jeder müsse die Dokumentation zur Theorie selbstständig schreiben. Besser wäre es gewesen, wenn wir frühzeitig den Lehrer gefragt hätten. Dann wäre es wahrscheinlich auch nicht dazu gekommen, dass wir uns am Abend noch einmal zusammensetzen mussten, um unsere Aufgabe fertigzustellen. | 1h |
+| FG1 | Done | Der Lehrer gab uns die wichtige Information, dass jeweils eine Dokumentation für T1 und eine für T2 erwartet wird und nicht für jede einzelne Person eine separate T1 und T2 Dokumentation. | 30min |
+| [T2 DevOps-Prozesse](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/T2_Theorie_DevOps_Prozesse/) | Done | Wir haben den Auftrag nun so aufgeteilt, dass Evans und Rabe gemeinsam T1 bearbeiten und Kunz, Nguyen und ich T2 übernehmen. Da wir mit der T2-Dokumentation zu spät angefangen haben, mussten wir uns am Abend noch einmal zusammensetzen, um sie gemeinsam fertigzustellen. | 2h |
+
+### Fazit
+Mein Fazit aus dieser gesamten Situation ist, dass Annahmen zwar hilfreich sein können, wir uns aber durch eine frühzeitige Klärung der Fakten viel Arbeit und Zeit hätten sparen können.
+
+### Learnings
+Frühzeitig nachfragen: Wenn Unklarheiten bei einem Auftrag bestehen, sollten wir lieber direkt beim Lehrer nachfragen, anstatt eigene Annahmen zu treffen.
