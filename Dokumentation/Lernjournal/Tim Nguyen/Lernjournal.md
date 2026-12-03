@@ -48,6 +48,16 @@ Nächstes Mal würde ich den Auftrag zuerst im Team anschauen und die Arbeit von
 
 
 ### Begriffe gelernt:
-Lead Time
-Dora-Metriken
-WIP-Limite (Work In Progress-Limite)
+Lead Time = Die Zeit von der Anforderung des Kunden, bis die Änderung live ist und der Kunde sie nutzen kann. Je kürzer, desto besser.
+
+DORA-Metriken = Kennzahlen, mit denen man misst, wie gut ein Team Software ausliefert. Die vier klassischen sind: wie oft deployt wird (Deployment Frequency), wie lange es vom Commit bis zur Produktion dauert (Lead Time for Changes), wie viele Deployments Fehler verursachen (Change Failure Rate) und wie schnell man nach einem Ausfall wieder läuft (Time to Restore).
+
+WIP-Limite (Work In Progress-Limite) = Eine Obergrenze dafür, wie viele Aufgaben gleichzeitig in Bearbeitung sein dürfen. So fängt man nicht zu viel auf einmal an, sondern erledigt die Aufgaben zuerst fertig.
+
+Integrationstests = Tests, die prüfen, ob mehrere Teile der Software richtig zusammenarbeiten, zum Beispiel ob die App korrekt mit der Datenbank kommuniziert.
+
+Systemtests = Tests, die die ganze Software als Gesamtsystem prüfen, so wie sie später läuft. Sie sind langsamer als Unit- und Integrationstests.
+
+Akzeptanztests = Tests, die prüfen, ob die Software das macht, was der Kunde verlangt hat. Die Frage ist also nicht nur „funktioniert es?“, sondern „ist es das Richtige?“.
+
+Silo = Teams, die nur in ihrem eigenen Bereich arbeiten, nicht wissen, was die anderen Teams machen, und nicht mit ihnen kommunizieren.
