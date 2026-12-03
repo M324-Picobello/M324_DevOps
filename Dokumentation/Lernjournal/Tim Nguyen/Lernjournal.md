@@ -14,3 +14,40 @@ Was ich komisch finde oder woran ich nie gedacht habe ist das ich bei meinem Kun
 
 ### Verbesserung / Ideen für Firma
 Ich werde mal Fragen was die Naming Convention von unseren Branches sind da die den Feature namen haben aber wir nicht wissen welche Userstorys da drin sind und warum wir nicht PBI dort drin haben, da man auch Testing direkt dortdrin machen kann.
+
+
+
+## 27.11.2026
+
+### Heutiges Thema
+DevOps-Kultur
+- CALMS
+- The Three Ways
+
+### Aktivitäten
+Lesen von T1
+
+### Gelerntes
+Für schnelle Deployments muss man Fehler akzeptieren. Es sollte erlaubt sein, Fehler zu machen. Das hat mich überrascht, weil in der Businesswelt sonst alles perfekt sein soll.
+
+Ausserdem sollte man die Grösse der Deployments anpassen. Besser sind viele Releases mit kleineren Änderungen als ein grosses Deployment, das über einen längeren Zeitraum entstanden ist. Bei grossen Deployments treten eher unvorhergesehene Probleme auf.
+
+### Parallelen
+In meinem Betrieb haben einige Personen die Unit-Tests bei Deployments auskommentiert weil es sonst nicht die changes akzeptiert. Die Kommunikation hat gefehlt.
+
+### Verbesserungen / Ideen für die Firma
+- Wege finden, wie man Mitarbeitende ermutigt, laufend Verbesserungen anzustossen.
+- Zeiten messen: wie lange es bis zum Deployment auf Prod dauert und wie lange es vom Kundenfeedback bis zum Deployment dauert. So sieht man, ob unser Prozess effektiv ist und wo es Probleme gibt.
+- Deployments kleiner halten.
+
+### Reflexion zur Gruppenarbeit
+Bei T1 und T2 waren wir ineffizient. Wir haben den Auftrag falsch verstanden und die Arbeit zu spät aufgeteilt. Deshalb mussten wir den Rest am Abend noch fertig machen. Ausserdem haben wir mehr an den Verbesserungen vom letzten Mal gearbeitet als am eigentlichen Auftrag. Wir haben auch nicht miteinander gesprochen, und alle haben das ganze T1 gelesen.
+
+Nächstes Mal würde ich den Auftrag zuerst im Team anschauen und die Arbeit von Anfang an aufteilen. Alle Aufträge sind in der Unterrichtszeit gut machbar, aber wir müssen anders aufteilen und anders vorgehen. Es zeigt sich, dass man auch im vierten Lehrjahr eine einfache Aufgabe nicht schafft, wenn das nicht stimmt.
+
+
+
+### Begriffe gelernt:
+Lead Time
+Dora-Metriken
+WIP-Limite (Work In Progress-Limite)
