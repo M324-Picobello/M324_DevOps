@@ -20,3 +20,19 @@ Mir ist aufgefallen, dass unser Team uns auf Anhieb gut verstand und wir recht s
 ### Negatives
 
 Die Klasse hatte sehr lange gebraucht, Teams zu bilden was fast dazu geführt hätte, dass auch unser Team aufgeteilt und alle Teams zufällig gemischt werden. Zum Glück konnte dann eine Lösung gefunden werden und wir konnten in unserem Team bleiben.
+
+### Zusammenfassung
+
+Heute arbeiteten wir an den Theorie-Aufgaben T1 und T2. Wir hatten ausserdem ein kurzes Gespräch mit Herr Pangri, bei dem er uns konstruktive Kritik geben könnte und wir so die Struktur unseres Repositories verbessern könnten.
+
+### Gelerntes
+
+Gelernt habe ich heute vor allem bei der Aufgabe T1, was CALMS bedeutet und bei T2, was ein Software Development Life Cycle (kurz SDLC) ist. Ausserdem ist mir erneut klar geworden, dass wir, bevor wir mit einer neuen Aufgabe beginnen, abklären, was genau erwartet wird, sonst verlieren wir eventuell mit einer falschen Lösung viel Zeit.
+
+### Positives
+
+Positiv war heute, dass ich weiter über wichtige DevOps Prozesse lernen und neues Wissen zu agilen Methoden anhäufen könnte. Vor allem konnte ich verstehen, was genau der Unterschied wischen SDLC und DevOps Life Cycle ist, was ich vorher nie so ganz genau wusste.
+
+### Negatives
+
+Nicht so gut lief heute das arbeiten an den zwei Theorie-Aufgaben. Zuerst dachten wir, dass jeder die Aufgaben selbst lösen sollte was dazu führte, dass wir viel länger als erwartet dafür gebraucht haben und wir unser wöchentliches Gespräch nicht mehr ganz führen können. Ausserdem mussten wir dann zu Hause die arbeiten fertig erledigen, da wir in den Lektionen nicht mehr fertig damit wurden.
