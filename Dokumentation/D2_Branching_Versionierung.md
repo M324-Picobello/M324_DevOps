@@ -75,7 +75,9 @@ Der Reviewer überprüft insbesondere:
 
 Falls Anpassungen notwendig sind, werden diese auf demselben Branch vorgenommen und anschliessend automatisch im Pull Request aktualisiert.
 
-Sobald der Pull Request approved wurde, kann er in main gemergt werden.
+Sobald der Pull Request approved wurde, kann er als Squash commit in main gemergt werden.
+
+![Squash commit option](squash-commit-option.png)
 
 ## CI/CD
 Unsere CI/CD-Pipeline unterstützt den Entwicklungs- und Integrationsprozess.
