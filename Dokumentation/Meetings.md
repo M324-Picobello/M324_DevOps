@@ -1,4 +1,4 @@
-# Meeting Documentations
+# Meeting Documentation
 
 ## Description:
 This Document is a recording/notes of each Team Meeting/Discussions that we have.
