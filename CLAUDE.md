@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a school project for developing the backend for a ticketing system, with the main goal of teaching the users DevOps skills. Further documentation can be found [here](.claude\Projekt4_Ticketsystem.md)
+This is a school project for developing the backend for a ticketing system, with the main goal of teaching the users DevOps skills. Further documentation can be found [here](.claude/Projekt4_Ticketsystem.md)
 
 ## Behavioral Guidelines
 
@@ -20,7 +20,7 @@ Before implementing:
 - If a simpler approach exists, say so. Push back when warranted.
 - If something is unclear, stop. Name what's confusing. Ask.
 - Project-specific: Decisions are to be explicitly made by the user. You may propose solutions to a solve prompt, which the user must decide upon.
-- Project-specific: This is a school project with specific AI restrictions, which you can find documented in german [here](.Claude/KI-Nutzungsrahmen_M324.md) and [here](.Claude/Promptbibliothek_M324.md).
+- Project-specific: This is a school project with specific AI restrictions, which you can find documented in german [here](.Claude/KI-Nutzungsrahmen_M324.md) and [here](.claude/Promptbibliothek_M324.md).
 
 
 ### 2. Simplicity First
