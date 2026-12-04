@@ -1,4 +1,6 @@
-## 13.11.2026
+
+
+## Start Modul 324 13.11.2026
 ### Heutiges Thema
 Heute Haben wir eine einführung in das Modul M324. Es wurde erklärt was DevOps ist.
 
@@ -17,7 +19,7 @@ Ich werde mal Fragen was die Naming Convention von unseren Branches sind da die 
 
 
 
-## 27.11.2026
+## DevOps-Kultur 27.11.2026
 
 ### Heutiges Thema
 DevOps-Kultur
@@ -25,7 +27,8 @@ DevOps-Kultur
 - The Three Ways
 
 ### Aktivitäten
-Lesen von T1
+- Lesen von T1 ()
+- Bearbeitung vom T2
 
 ### Gelerntes
 Für schnelle Deployments muss man Fehler akzeptieren. Es sollte erlaubt sein, Fehler zu machen. Das hat mich überrascht, weil in der Businesswelt sonst alles perfekt sein soll.
@@ -43,7 +46,7 @@ In meinem Betrieb haben einige Personen die Unit-Tests bei Deployments auskommen
 ### Reflexion zur Gruppenarbeit
 Bei T1 und T2 waren wir ineffizient. Wir haben den Auftrag falsch verstanden und die Arbeit zu spät aufgeteilt. Deshalb mussten wir den Rest am Abend noch fertig machen. Ausserdem haben wir mehr an den Verbesserungen vom letzten Mal gearbeitet als am eigentlichen Auftrag. Wir haben auch nicht miteinander gesprochen, und alle haben das ganze T1 gelesen.
 
-Nächstes Mal würde ich den Auftrag zuerst im Team anschauen und die Arbeit von Anfang an aufteilen. Alle Aufträge sind in der Unterrichtszeit gut machbar, aber wir müssen anders aufteilen und anders vorgehen. Es zeigt sich, dass man auch im vierten Lehrjahr eine einfache Aufgabe nicht schafft, wenn das nicht stimmt.
+Nächstes Mal würde ich den Auftrag zuerst im Team anschauen und die Arbeit von Anfang an aufteilen. Alle Aufträge sind in der Unterrichtszeit gut machbar, aber wir müssen anders aufteilen und anders vorgehen. Es zeigt sich, dass man auch im vierten Lehrjahr eine einfache Aufgabe nicht schafft, wenn das nicht weiss wie man vorgeht.
 
 
 
@@ -61,3 +64,5 @@ Systemtests = Tests, die die ganze Software als Gesamtsystem prüfen, so wie sie
 Akzeptanztests = Tests, die prüfen, ob die Software das macht, was der Kunde verlangt hat. Die Frage ist also nicht nur „funktioniert es?“, sondern „ist es das Richtige?“.
 
 Silo = Teams, die nur in ihrem eigenen Bereich arbeiten, nicht wissen, was die anderen Teams machen, und nicht mit ihnen kommunizieren.
+
+
