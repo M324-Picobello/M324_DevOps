@@ -25,7 +25,35 @@ Bei CI integrieren alle Entwickler ihre Änderungen mindestens täglich in einen
 3. GitHub Docs: _Continuous integration_. https://docs.github.com/en/actions/get-started/continuous-integration
 4. Atlassian: _Continuous Integration_. https://www.atlassian.com/continuous-delivery/continuous-integration
 
----
+## 2. Was sind die Vor- und Nachteile von CI?
+
+### Welche Vorteile bringt die Einführung von CI für die Softwareentwicklung?
+
+#### Skalierung
+
+Continuous Integration hilft, verschiedene Bereiche im Projekt effizient zu skalieren. So können zum Beispiel Entwicklungsteams, Codebasen und Infrastruktur flexibel skaliert werden. Skalierbarkeit wird möglich, indem Abhängigkeiten zwischen einzelner Funktionen beseitigt werden.
+
+#### Feedback-Loops
+
+CI erlaubt für schnelleres Feedback, da Teams mit einer optimierten CI-Integration Ideen schneller testen und Designs vortlaufend verbessern können. Änderungen können schnell implementiert werden und Fehler behoben werden.
+
+#### Kommunikation
+
+Dank CI kann technische Kommunikation und Verantwortlichkeit verbsessert werden. Es ermöglicht eine engere Zusammenarbeite innerhalb des Teams zwischen Entwicklung und Betrieb. Mithilfe von Pull-Requests profitieren Entwickler von Wissensaustausch und den Code anderen Entwicklern einzusehen und zu kommentieren.
+
+### Welche Herausforderungen können bei der Implementierung und im Betrieb von CI auftreten?
+
+CI hilft nur, wenn das Team selbst engangiert ist und aktiv am Projekt arbeitet. Soll dies nicht der Fall sein, kann es schwierig sein, eine gute CI-Pipeline zu implementieren. Es ist auch notwendig, dass alle Entwickler miteinander kommunizieren.
+
+### Wie beeinflusst CI langfristig die Produktqualität und den Workflow in einem Team?
+
+CI beinflusst den Workflow vor allem, in dem es den Prozess verschnellert. Da ein wichtiger Bestandteil von CI das geben von Feedback ist, werden so Fehler minimiert und die Produktqualität weiter erhöht.
+
+### Quellen:
+
+https://www.atlassian.com/continuous-delivery/continuous-integration
+
+https://martinfowler.com/articles/continuousIntegration.html
 
 ## 3. Was ist Continuous Testing, und wie wird es umgesetzt?
 
@@ -56,9 +84,46 @@ Unten stehen viele schnelle Unit-Tests, oben wenige langsame End-to-End-Tests. T
 5. JaCoCo: _Coverage Counters_. https://www.jacoco.org/jacoco/trunk/doc/counters.html
 6. PIT: _Mutation Testing_. https://pitest.org/
 
+## 4. Was ist eine Branching-Strategie, und welches sind die bekanntesten Ansätze?
+
+Eine Branchingstrategie ist die Art und Weise, wie man Git-Branches organisiert und zusammenführt. Das wählen der richtigen Branching-Strategie ist wichtig, da nicht jede Strategie die gleichen Ziele verfolgt. 
+
+### Warum sind Branching-Strategien für die Versionskontrolle wichtig?
+
+Branching-Strategien sind wichtig, um eine klare Struktur zu haben. 
+
+### Wie beeinflussen unterschiedliche Strategien die Code-Organisation und den Arbeitsfluss in Teams?
 
 
-----
+
+### Welche Branching-Strategien werden häufig verwendet, und worin unterscheiden sie sich?
+
+#### GitFlow
+
+![GitFlow](image-3.png)
+
+GitFlow ist einer der bekanntesten Branching Strategien.
+
+* Main: Der Haupt-Branch. Enthält den offiziellen Release und die Release-History.
+* Feature Branches: Dienen der Entwicklung neuer Features.
+* Hotfix: Kleinere aber wichtige Fixes, die meistens nach dem Release einer grösseren Version gepusht werden.
+* Bugfix: Fixes von Bugs im Main Release Branch.
+
+#### GitHub Flow
+
+![GitHub Flow](image-4.png)
+
+GitHub Flow ist...
+
+![GitLab Flow](image-5.png)
+
+GitLab Flow ist...
+
+### Quellen
+
+https://dev.to/karmpatel/git-branching-strategies-a-comprehensive-guide-24kh
+
+https://docs.gitlab.com/user/project/repository/branches/strategies/
 
 ## 5. Wie kann man Commits und Branches mit User Stories verknüpfen?
 
@@ -85,7 +150,7 @@ Unten stehen viele schnelle Unit-Tests, oben wenige langsame End-to-End-Tests. T
 6. GitLab Docs: _Crosslinking issues_. https://docs.gitlab.com/user/project/issues/crosslinking_issues/
 7. Atlassian: _Reference issues in your development work_. https://support.atlassian.com/jira-software-cloud/docs/reference-issues-in-your-development-work/
 
----
+## 6. Welche Merge-Strategien gibt es, und wann werden sie verwendet?
 
 ## 7. Was ist Semantic Versioning, und wie wird es eingesetzt?
 
@@ -115,7 +180,7 @@ Unten stehen viele schnelle Unit-Tests, oben wenige langsame End-to-End-Tests. T
 3. Maven: _Getting Started Guide_. https://maven.apache.org/guides/getting-started/index.html
 4. Conventional Commits 1.0.0. https://www.conventionalcommits.org/de/v1.0.0/
 
----
+## 8. Welchen Unterschied haben Mono- und Multirepo-Ansätze im Kontext von Microservices?
 
 ## 9. Was ist ein Artifact-Repository, und welche Aufgaben erfüllt es?
 
