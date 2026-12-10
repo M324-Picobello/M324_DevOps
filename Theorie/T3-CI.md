@@ -24,8 +24,18 @@ Welche Praktiken und Namenskonventionen können helfen, diese Verknüpfung effek
 Wie unterstützen Tools die Verbindung zwischen Aufgabenmanagement und Code-Repositories?
 6. Welche Merge-Strategien gibt es, und wann werden sie verwendet?¶
 Welche Ansätze gibt es, um Änderungen aus einem Branch in einen anderen zu integrieren?
+
+Es gibt verschiedene Methoden wie man zwei Branches kombinieren kann (Mergen). Dabei probiert git einen gemeinsamen Basis-Commit zu erstellen und und einen normalen Commit zu machen und die zwei Vorgänger-Commits gibt. 
+
+Dabei gibt es Arten wie man die  
+
 Wie beeinflussen unterschiedliche Merge-Strategien die Historie und die Nachvollziehbarkeit von Änderungen?
 Unter welchen Umständen wird welche Strategie bevorzugt?
+
+https://www.atlassian.com/de/git/tutorials/using-branches/merge-strategy
+https://www.akros.ch/git-merge-strategien-sauberer-code-beginnt-im-repository/
+https://www.datacamp.com/de/tutorial/git-merge?dc_referrer=https%3A%2F%2Fwww.google.com%2F
+
 7. Was ist Semantic Versioning, und wie wird es eingesetzt?¶
 Wie hilft Semantic Versioning bei der Verwaltung von Software-Versionen?
 Welche Konventionen werden bei Semantic Versioning angewendet?
