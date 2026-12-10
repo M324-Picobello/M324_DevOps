@@ -66,3 +66,59 @@ Akzeptanztests = Tests, die prüfen, ob die Software das macht, was der Kunde ve
 Silo = Teams, die nur in ihrem eigenen Bereich arbeiten, nicht wissen, was die anderen Teams machen, und nicht mit ihnen kommunizieren.
 
 
+
+
+## Branching Strategien 04.12.2026
+
+### Heutiges Thema
+- Branching Strategien erstellen
+- Plenum (Papier Schiff Experiment)
+
+### Aktivitäten
+- Erstellung D2 (Branching Konzept erstellen im Projekt)
+- Erstellung T3 (Branching Strategien)
+- Plenum (Papier Schiff Experiment)
+
+### Gelerntes
+
+Wir haben uns Branching strategien angeschaut. Genauer angeschaut habe ich den GitHub Flow, denn ich habe festgestellt das wir unser Projekt schon auf anhand diesen Konzept unsere Branches haben. 
+![alt text](pictures/githubflow.png)
+https://dev.to/karmpatel/git-branching-strategies-a-comprehensive-guide-24kh#gitflow
+
+
+
+### Parallelen
+Dank der SemVer weiss ich auch, im **Betrieb**, wie gross ein Update ist und ob ich danach genauer prüfen muss. Auch bei **Games** sehe ich an der Versionsnummer, ob ein Update nur ein kleiner Patch, ein neues Feature oder ein grosses Update ist.
+
+
+
+
+### Verbesserungen / Ideen für die Firma
+- Ich habe Meetings mit meinen PM gehalten, um alle Punkte die ich am Tag 1 und Tag 2 vom Modul als verbessungen aufgeschrieben habe für verbesserungen. 
+
+Daraus hat sich heraus gestellt, dass uns die DevOps Culture fehlt. (Wir kommentieren Unit Tests aus um Piplines (automatisieren unsere Fehler/keine Kommunikaition) Wir ermutigen nicht leute um sich zu verbessern. Es gibt keine Fingerpointing Culture, aber es hat eine gewisse Silo Kultur zumindest unter den arbeitern, aber nicht bei den Chefs)
+
+- Work-In-Progress-Limite (W.I.P) in der Firma Implementieren. Da es Bottelnecks gibt und nur 1 Person testing macht.
+
+- Ich habe als Scrum Master nun auch ein Board erstellt wo wir sehen wie viele Story points sehen für einen sprint pro technologie, da nur 1 person testing macht damit sehen wir wo es hilf bedarf hat.
+
+
+
+### Kritische Reflexion
+#### Experiment Papierflieger
+Wir haben mehrere Durchläufe gemacht einmal mit **Pull** und einmal mit **Pull und wait** bei beiden hatten wir trotzdem das gleiche Problem unzwar der Bottleneck. Beim ersten durchlauf wo wir genau nur einen bauten gab es noch kein Problem doch als wir viele erledigten mussten hatten wir extremst probleme bei einer Person, da der schritt bei der Person komplexer war und zudem noch viel war. Die letzte Person hat quasi nichts gemacht und die Person in der mitte war ausgelastet. Ich würde nächstes mal den Probe durchlauf nutzen um die Zeit bei den EINZELNEN Stationen zu messen und anhand dessen die Arbeit aufteilen.
+
+#### Betrieb
+Wir haben einige Punkte angeschaut und haben festgestellt das an unserem Projekt noch einiges zu verbessern gibt Vorallem in der Kultur und voransgehensweise. Ich habe in diesem Modul das erste mal gelernt das Lernjournal auch in meinem Betrieb anzuwenden. Theorie ist gut aber wenn man diese Im Betrieb anwenden kann ist es extremst hilfreich die Probleme und Kultur zu verstehen. Denn um die Kultur zu verstehen muss man die Probleme der Gründer der Kultur verstehen und sich in die Lage versetzten, denn die Gründer hatten genau die gleichen Probleme wie ich Momentan im Betrieb.
+
+
+
+
+
+### Begriffe gelernt:
+SemVer = ist ein Standard für Versionsnummern im Format MAJOR.MINOR.PATCH, an dem man direkt erkennt, ob ein Update inkompatible Änderungen, neue Funktionen oder nur Bugfixes verbessert worden ist.
+
+
+
+
+
