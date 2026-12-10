@@ -25,16 +25,47 @@ Wie unterstützen Tools die Verbindung zwischen Aufgabenmanagement und Code-Repo
 6. Welche Merge-Strategien gibt es, und wann werden sie verwendet?¶
 Welche Ansätze gibt es, um Änderungen aus einem Branch in einen anderen zu integrieren?
 
-Es gibt verschiedene Methoden wie man zwei Branches kombinieren kann (Mergen). Dabei probiert git einen gemeinsamen Basis-Commit zu erstellen und und einen normalen Commit zu machen und die zwei Vorgänger-Commits gibt. 
-
-Dabei gibt es Arten wie man die  
-
 Wie beeinflussen unterschiedliche Merge-Strategien die Historie und die Nachvollziehbarkeit von Änderungen?
 Unter welchen Umständen wird welche Strategie bevorzugt?
 
-https://www.atlassian.com/de/git/tutorials/using-branches/merge-strategy
+Es gibt verschiedene Methoden wie man zwei Branches kombinieren kann (Mergen). Dabei probiert git einen gemeinsamen Basis-Commit zu erstellen und und einen normalen Commit zu machen und die zwei Vorgänger-Commits gibt. Dabei gibt es verschiedene Arten wie man die mergen kann. 
+### Fast Forward Merge
+Dieser Merge ist möglich, wenn der Main Branch seit dem Abzweigen vom Feature-Branch keine neuen commits hat. Git verschiebt dann nur den Zeiger (HEAD) des Main Branches auf den Feature-Branch. Ein Merge-Commit entsteht nicht, und der Verlauf bleibt linear. 
+
+***Wann sollte man diesen Merge anwenden.*** Wenn auf dem Main Branch keine neuen Commits dazugekommen sind, seit der Feature-Branch erstellt wurde. Ist auch Ideal für Kollaborative arbeit.
+
+![Fast-Forward Merge](https://media.geeksforgeeks.org/wp-content/uploads/20260227120228931463/fast_forward_merge.webp)
+
+
+### Three Way Merge
+Wenn auf beiden Seiten neue Commits gemacht worden sind, sucht Git den gemeinsamen alten gemeinsamen Commit und legt einen neuen Merge-Commit dazu. Dabei bleibt in der Commit History beider Zweige auf Main. 
+
+***Wann sollte man diesen Merge anwenden.*** Für Hotfixes und um eine detailierte History auf zu erhalten.
+![Three-Way Merge](https://media.geeksforgeeks.org/wp-content/uploads/20260227120248962780/recursive_merge.webp)
+
+###  Squash Merge
+Alle Commits des Feature-Branch werden als ein einziger Commit im Main dargestellt, also die einzelnen commits vom Feature-Branch verschwinden.
+
+***Wann sollte man diesen Merge anwenden.*** Ist es Ideal für Projekte die Länger gehen und grösser sind.Auch wenn man in der Unordnung viele kleine Commits hat. Er hilft, die Commit History sauber zu halten.
+
+### Rebase
+Hier werden die Commits vom Feature-Branch auf den Main Branchgesetzt. Das Resultat ist, dass es ein linearen Verlauf gibt ohne Merge-Commits, dabei wird die Historie aber umgeschrieben.
+
+***Wann sollte man diesen Merge anwenden.*** Wenn man einen linearen Verlauf ohne Merge-Commits möchte.
+
+![Rebase](https://www.akros.ch/wp-content/uploads/2025/07/3.-after-rebase2.png)
+
+Quellen
+https://dev.to/aws-builders/merging-strategies-handling-conflicts-like-a-pro-4d0h
 https://www.akros.ch/git-merge-strategien-sauberer-code-beginnt-im-repository/
 https://www.datacamp.com/de/tutorial/git-merge?dc_referrer=https%3A%2F%2Fwww.google.com%2F
+https://medium.com/agileactors/branching-and-merging-strategies-371ff36b5a55
+https://www.geeksforgeeks.org/git/merge-strategies-in-git/
+
+Bilder
+https://media.geeksforgeeks.org/wp-content/uploads/20260227120228931463/fast_forward_merge.webp
+https://media.geeksforgeeks.org/wp-content/uploads/20260227120248962780/recursive_merge.webp
+https://www.akros.ch/wp-content/uploads/2025/07/3.-after-rebase2.pn
 
 7. Was ist Semantic Versioning, und wie wird es eingesetzt?¶
 Wie hilft Semantic Versioning bei der Verwaltung von Software-Versionen?
