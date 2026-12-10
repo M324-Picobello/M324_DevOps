@@ -51,9 +51,8 @@ CI beinflusst den Workflow vor allem, in dem es den Prozess verschnellert. Da ei
 
 ### Quellen:
 
-https://www.atlassian.com/continuous-delivery/continuous-integration
-
-https://martinfowler.com/articles/continuousIntegration.html
+1. Atlassian: _What is continuous integration?_. https://www.atlassian.com/continuous-delivery/continuous-integration
+2. Fowler, M.: _Continuous Integration_. https://martinfowler.com/articles/continuousIntegration.html
 
 ## 3. Was ist Continuous Testing, und wie wird es umgesetzt?
 
@@ -121,9 +120,8 @@ GitLab Flow ist...
 
 ### Quellen
 
-https://dev.to/karmpatel/git-branching-strategies-a-comprehensive-guide-24kh
-
-https://docs.gitlab.com/user/project/repository/branches/strategies/
+1. Patel, K.: _Git Branching Strategies: A Comprehensive Guide_. https://dev.to/karmpatel/git-branching-strategies-a-comprehensive-guide-24kh
+2. GitHub Docs: _Branching strategies_. https://docs.gitlab.com/user/project/repository/branches/strategies/
 
 ## 5. Wie kann man Commits und Branches mit User Stories verknüpfen?
 
