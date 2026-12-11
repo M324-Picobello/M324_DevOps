@@ -1,0 +1,6 @@
+[submodule "M324_User_Management_Service"]
+	path = M324_User_Management_Service
+	url = git@github.com:M324-Picobello/M324_User_Management_Service.git
+[submodule "M324_Ticket_Management_Service"]
+	path = M324_Ticket_Management_Service
+	url = git@github.com:M324-Picobello/M324_Ticket_Management_Service.git
