@@ -62,7 +62,7 @@ Früher wurde in einer eigenen Testphase am Ende getestet, oft manuell. Das war 
 
 **Typische Testarten – die Testpyramide**:
 
-![prozess.png](../../../../Downloads/prozess.png)
+![Testpyramide](image-6.png)
 
 Unten stehen viele schnelle Unit-Tests, oben wenige langsame End-to-End-Tests. Tiefe Tests sind schnell und zeigen genau, wo ein Fehler liegt. Hohe Tests sind langsam und brüchig.
 
@@ -112,11 +112,11 @@ GitFlow ist einer der bekanntesten Branching Strategien.
 
 ![GitHub Flow](image-4.png)
 
-GitHub Flow ist...
+GitHub Flow ist die 
 
 ![GitLab Flow](image-5.png)
 
-GitLab Flow ist...
+
 
 ### Quellen
 
@@ -150,7 +150,6 @@ GitLab Flow ist...
 
 ## 6. Welche Merge-Strategien gibt es, und wann werden sie verwendet?
 
-6. Welche Merge-Strategien gibt es, und wann werden sie verwendet?¶
 Welche Ansätze gibt es, um Änderungen aus einem Branch in einen anderen zu integrieren?
 
 Wie beeinflussen unterschiedliche Merge-Strategien die Historie und die Nachvollziehbarkeit von Änderungen?
