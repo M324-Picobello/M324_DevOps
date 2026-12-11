@@ -19,8 +19,8 @@ Das Zweite, womit ich ehrlich gesagt nicht gerechnet hatte, war, dass hinter der
 Einen genauen Bezug zur Praxis konnte ich nicht herstellen, da ich nie in der Praxis eine Arbeit als Team gestartet habe bzw. .claude benutzt habe. Die Zusammenarbeit hat bei der Arbeit auch eine ganz andere Dynamik als in der Schule.
 
 ### Selbstreflexion
-Positiv: Der Start ins Projekt sieht bisher vielversprechend aus.
-Negativ: Ich konnte bisher keine grossen Aufgaben übernehmen, was aber primär daran liegt, dass es ein Projekt Init war und wir zu fünft waren. Ich werde aber versuchen, beim nächsten Mal eher eine Aufgabe zu finden, die ich übernehmen kann.
+**Positiv:** Der Start ins Projekt sieht bisher vielversprechend aus.
+**Negativ:** Ich konnte bisher keine grossen Aufgaben übernehmen, was aber primär daran liegt, dass es ein Projekt Init war und wir zu fünft waren. Ich werde aber versuchen, beim nächsten Mal eher eine Aufgabe zu finden, die ich übernehmen kann.
 
 # Tag 2 20.11.2026
 | Aufgabe | Status | Beschreibung | Benötigte Zeit |
@@ -40,3 +40,25 @@ Mein Fazit aus dieser gesamten Situation ist, dass Annahmen zwar hilfreich sein 
 
 ### Learnings
 Frühzeitig nachfragen: Wenn Unklarheiten bei einem Auftrag bestehen, sollten wir lieber direkt beim Lehrer nachfragen, anstatt eigene Annahmen zu treffen.
+
+# Tag 4 04.12.2026
+| Aufgabe | Status | Beschreibung | Benötigte Zeit |
+| --- | --- | --- | --- |
+| [D2 Branching Strategie](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/D2_Branching_Strategie/) | Done | Nguyen und ich haben gemeinsam die Branching-Strategie für unser Team ausgearbeitet. Ursprünglich hatte ich die Branching-Strategie auf Basis von Gitflow erstellt. Als die Strategie für mich bereits fast fertig ausgearbeitet war, entdeckte ich jedoch noch die GitHub-Flow-Strategie und bemerkte, dass sie tatsächlich fast identisch mit dem Vorgehen war, das wir als Gruppe bereits bis Tag 3 benutzt hatten. Nach einer kurzen Absprache im Team wechselte ich die Dokumentation entsprechend. (Schöne Zusatzarbeit und das meine ich ernst! Es hat irgendwie sogar Spass gemacht, beide Strategien so ausführlich und erweiterbar aufzuschreiben.) | 3h |
+
+### Fazit
+Die zusätzliche Arbeit für Gitflow war jedoch nicht umsonst. Falls unser Projekt in Zukunft an Komplexität gewinnt, könnten wir relativ schnell und unkompliziert zu Gitflow wechseln, und die Dokumentation wäre bereits vorhanden. Ein Backup der Gitflow-Strategie habe ich noch lokal gespeichert.
+
+### Learnings
+- Grundsätzlich habe ich SemVer mit Major.Minor.Patch reflektiert, da dies für die Dokumentation genau genug ist.
+
+- Ich wusste zwar bereits von Main-only, Gitflow und Trunk-Based Development, aber dass es auch noch weitere, etwas strengere bzw. lockerere Varianten wie GitLab Flow und GitHub Flow gibt, war mir neu.
+
+### Bezug zur Praxis
+Bei der Arbeit nutzen mein Team und ich (ich habe vor Kurzem das Team gewechselt, daher trifft das aktuell nicht mehr zu) Gitflow. Das hat bisher immer problemlos funktioniert. Da alles reibungslos lief, habe ich die Strategie nie wirklich hinterfragt oder darüber nachgedacht, ob es möglicherweise auch andere Ansätze gibt.
+
+Für unser kleineres Schulprojekt sollte jedoch der simplere GitHub Flow vollkommen ausreichen.
+
+### Selbstreflexion
+**Positiv:** Ich konnte mich super in das Schreiben der Dokumentation vertiefen und die Zeit raste nur so an mir vorbei.
+**Negativ:** Dadurch habe ich die Arbeit von D2 schlecht aufgeteilt, sodass Nguyen primär prüfen konnte, ob das, was ich dokumentiere, Sinn ergibt (Stichwort: schlechte Arbeitsaufteilung / mein Verschulden).

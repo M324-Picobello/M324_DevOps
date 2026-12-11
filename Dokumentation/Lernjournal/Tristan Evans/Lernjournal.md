@@ -112,3 +112,53 @@ In T2 we looked at the difference between the classic **SDLC** and the **DevOps 
 > **What I will do differently next time:** At the start of each lesson I want us to look at the tasks for the day first and decide together how much time we give to fixing older work. Feedback can then go on the Kanban board as its own tasks, so it doesn't take over the whole lesson.
 
 *Sources:* T1 – DevOps-Kultur: [CALMS](https://ch-tbz-it.gitlab.io/Stud/m324/Kultur/CALMS/) und [The Three Ways](https://ch-tbz-it.gitlab.io/Stud/m324/Kultur/TheThreeWays/), T2 – DevOps Prozesse
+
+---
+
+## Day 3 – 2026-11-30
+
+| Time          | Duration        | Location   |
+|---------------|:---------------:|------------|
+| 08:10 – 11:40 | 4 school hours  | School TBZ |
+
+**Task:** [T3 – Continuous Integration](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/T3_Theorie_Continuous_Integration/) (my part: topics 1, 3, 5, 7 and 9)
+
+### My Goal for Today
+
+- [x] Understand my five T3 topics well enough to explain them in the FG without notes, not just write them down.
+
+### What I Did and Why
+
+T3 has nine topics, so we split them in the team. I took topics 1, 3, 5, 7 and 9 (CI, Continuous Testing, linking commits to user stories, Semantic Versioning and artifact repositories). I picked these because they felt connected to me, and because they are closest to what we will actually build later in P3 and P3b.
+
+This time I used AI (Claude Code) differently than I expected. We set it up with the TBZ AI guidelines as a tutor, so it did not give me answers. Instead it gave me real sources, told me what to look for in them, and asked me questions back. Honestly, at first this felt slower than just getting a text. But I noticed quickly that I understood things much better, because I had to think the answer through myself before it confirmed or corrected me.
+
+### What Surprised Me
+
+The moment I remember most was a question about Semantic Versioning. I asked why renaming a JSON field (`skilllevel` to `skillLevel`) should be a MAJOR update, because in the code it is such a tiny change. The AI did not answer directly. It asked me what would happen in our ticket service if the employee service renamed the field. When I thought about it, I realised the ticket service would not find the field anymore and the check would break. That was the "click": SemVer is not about how big the change is in the code, it is about what the change means for whoever uses your API.
+
+What surprised me even more was the next step. The ticket service would not crash, it would just silently get an empty value. That is actually worse, because nobody notices. Suddenly topic 3 (testing) made much more sense to me, because this is exactly the kind of error that only a test between the services would catch.
+
+I was also surprised how many of the topics were already in our own project without me knowing it. Our `pom.xml`, which I set up on Day 1, has the version `1.0-SNAPSHOT`. I had never asked myself what "SNAPSHOT" means. And our branch names already start with the issue number (for example `53-theorieaufgabe-t3`), which is exactly what topic 5 is about. It was a strange but good feeling to see that the theory describes things we were already doing.
+
+### What I Learned
+
+- **The topics are connected, not separate:** SNAPSHOT versions link Semantic Versioning (topic 7) with the artifact repository (topic 9): released versions never change, SNAPSHOTs do. Once I saw that, the topics stopped feeling like a list and started to feel like one system.
+- **Same code does not mean the same result:** At first I did not understand why rebuilding for production is risky if the source code is the same. Then I realised that the environment and dependencies can be different, so the new build is not the one that was tested. That is why "build once, deploy many" makes sense to me now.
+- **Being asked questions teaches more than getting answers:** I learned more from the AI because it made me think first. I want to keep using it like this.
+
+### Problems and How I Thought About Them
+
+My biggest difficulty was not the content but my own impatience. Several times I just wanted the answer, especially when I was stuck. I had to accept that the slow way was the reason I actually understood it in the end.
+
+Another thing I noticed: while reading, I kept finding interesting side topics (reproducible builds, mutation testing, Jackson settings in Spring Boot). After Day 1 and Day 2 I know that I tend to go off scope, so this time I tried to notice when I was drifting and come back to my five topics.
+
+### Reflection
+
+> **What went well:** I really understood my topics instead of just collecting information, and I can now explain them with examples from our own project. Using AI as a tutor worked much better than I expected.
+>
+> **What didn't go well:** I was sometimes impatient and wanted quick answers. I also realised that I had used things in our project (like `1.0-SNAPSHOT`) without understanding them.
+>
+> **What I will do differently next time:** When I set something up, I want to understand what each part means instead of just taking the default. And I want to keep asking myself "what does this mean for our project?" while reading theory, because that is when things really make sense to me.
+
+*Sources:* [T3 – Continuous Integration](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/T3_Theorie_Continuous_Integration/), [Semantic Versioning 2.0.0](https://semver.org/lang/de/), [Maven – Getting Started](https://maven.apache.org/guides/getting-started/index.html)

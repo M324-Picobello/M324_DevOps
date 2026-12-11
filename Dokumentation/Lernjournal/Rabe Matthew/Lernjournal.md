@@ -28,6 +28,22 @@ Ich persönlich habe die Vorgehensweise und den Ort, an dem wir alle im Projekt 
 
 Leider gingen wir davon aus, dass jedes Teammitglied seine eigene Kopie der Dokumente T1 und T2 erstellen müsse, wodurch wir während des Unterrichts viel Zeit damit verloren haben, das Material durchzuarbeiten. Erst später konnten wir dies mit dem Lehrer klären; daraufhin teilten wir die Arbeit untereinander auf, um sie zu erledigen. Da wir nicht genug Zeit hatten, um sie während des Unterrichts fertigzustellen, mussten wir um zusätzliche Zeit bitten, um sie noch vor Ende des Tages abzuschliessen.
 
-## Fazit
+### Fazit
 
 Wir müssen die Aufgaben klar verteilen und früh bestimmen, wer ist für welche Aufgabe verantwortlich, da es gibt viel zu tun and viel zu lernen. Das würde uns ganz klar am Schluss der Tag mit unserer Meeting.
+
+## 04.12.2026
+
+### Positiv
+
+Ich habe die ersten Repos für die Microservices hinzugefügt und die Struktur sowie den Inhalt unserer Dokumentation weiter verbessert; ausserdem habe ich dazu beigetragen, in der Diskussion Klarheit darüber zu schaffen, wer welche Aufgaben übernimmt.
+
+Ich muss noch prüfen, ob sich Änderungen an den Microservice-Repos nicht auf das Meta-Repo auswirken. Ich habe dies lokal so eingerichtet und ein spezielles Skript zum Abrufen von Updates hinzugefügt, kann dies jedoch nicht für meine Teammitglieder garantieren. Dies muss ich noch überprüfen und verifizieren.
+
+### Negativ
+
+Ich hatte Schwierigkeiten, die Submodule richtig einzurichten, damit die Microservice-Repos zum Haupt-Meta-Repo hinzugefügt werden konnten. Der Hauptgrund dafür lag in meiner lokalen Umgebung, da ich sowohl Windows als auch WSL nutze, die beide über eigene Umgebungseinstellungen und SSH-Schlüssel verfügen. Das hat mich Zeit gekostet, die ich sonst für die weitere Verbesserung der Dokumentation und die Einrichtung der Microservice-Repos hätte nutzen können.
+
+### Fazit
+
+Was das Experiment „Push“ vs. „Pull/Wait“ mit Papierbooten angeht: Wären das Experiment und die Zeitmessungen noch einige Male über einen längeren Zeitraum hinweg durchgeführt worden, hätten die Ergebnisse eher den Erwartungen entsprochen als dies tatsächlich der Fall war. Zudem gab es einige zusätzliche Faktoren, wie zum Beispiel ein Missverständnis an der letzten Station darüber, wie das Papierboot entfaltet werden sollte, was zu weiteren Verzögerungen während der „Pull/Wait“-Runde führte. Für mich ähnelte die Erfahrung eher „Push/Wait“ als „Pull/Wait“. Ansonsten habe ich meinen Teil ohne Probleme erledigt.

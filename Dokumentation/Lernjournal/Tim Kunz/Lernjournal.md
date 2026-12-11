@@ -21,6 +21,8 @@ Mir ist aufgefallen, dass unser Team uns auf Anhieb gut verstand und wir recht s
 
 Die Klasse hatte sehr lange gebraucht, Teams zu bilden was fast dazu geführt hätte, dass auch unser Team aufgeteilt und alle Teams zufällig gemischt werden. Zum Glück konnte dann eine Lösung gefunden werden und wir konnten in unserem Team bleiben.
 
+## 27. November 2026
+
 ### Zusammenfassung
 
 Heute arbeiteten wir an den Theorie-Aufgaben T1 und T2. Wir hatten ausserdem ein kurzes Gespräch mit Herr Pangri, bei dem er uns konstruktive Kritik geben könnte und wir so die Struktur unseres Repositories verbessern könnten.
@@ -36,3 +38,21 @@ Positiv war heute, dass ich weiter über wichtige DevOps Prozesse lernen und neu
 ### Negatives
 
 Nicht so gut lief heute das arbeiten an den zwei Theorie-Aufgaben. Zuerst dachten wir, dass jeder die Aufgaben selbst lösen sollte was dazu führte, dass wir viel länger als erwartet dafür gebraucht haben und wir unser wöchentliches Gespräch nicht mehr ganz führen können. Ausserdem mussten wir dann zu Hause die arbeiten fertig erledigen, da wir in den Lektionen nicht mehr fertig damit wurden.
+
+## 4. Dezember 2026
+
+### Zusammenfassung
+
+Heute begannen wir mit der Arbeit am Theorieblock T3, in dem es um Continuous Integration geht. Wir besprachen ebenfalls wieder die Kritik des Lehrers mit Ihm und konnten unsere Arbeit weiterhin verbessern.
+
+### Gelerntes
+
+Gelernt habe ich, was Branchenstrategien sind und dass es verschiedene Branchenstrategien für verschiedene Arten von Projekten, bzw Projektstrukturen gibt. Vor der Arbeit an dieser Aufgabe und dem Recherchieren dachte ich, dass jede Firma eine eigene Art hat, wie Branchen aufgesetzt werden / Dass es eine Variante gibt mit den klassischen Branchen feature, release, bugfix und ein master / main und sich einfach alle darauf geeinigt haben, diese zu nutzen. Bei uns in der Firma nutzen wir etwas ähnliches wie GitHub flow, also einen master, davon weg feature und bugfix Branches, aber zusätzlich auch noch release Branches.
+
+### Positives
+
+Positiv war heute, dass ich mehr über CI und Branchenstrategien lernen konnte und dass wir trotz den Problemen die wir hatten, mit T3 schon sehr weit gekommen sind.
+
+### Negatives
+
+Da wir uns nicht sicher waren, ob T3 jetzt am gleichen Abend noch fertig werden sollte oder ob wir noch bis nächste Woche Zeit haben, beeilten wir uns wieder und lösten unnützen Stress aus, worunter auch die Qualität des Dokuments leidete. Ausserdem arbeiteten wir nur zu zweit an der Aufgabe während der Rest des Teams an anderen Dingen arbeitete, was der Sache ebenfalls nicht half. In Zukunft sollten wir Deadlines und andere Unklarheiten rascher abklären, bevor wir uns darüber den Kopf zerbrechen.
