@@ -28,3 +28,37 @@ Die Zuständigkeiten für die Dokumentationsaufgaben wurden wie folgt verteilt:
 - - T1-Dokumentation: Rabe, Evans
 
 Aufgrund der fehlenden Dokumentation haben wir vereinbart, uns heute um 17:30 Uhr erneut zu treffen, um die verbleibenden Aufgaben zu erledigen.
+
+### 11.12.2026 11:42
+
+Stand der Dinge:
+
+Matthew
+1. Beide Microservices initialisiert, Umgebung definiert
+2. Dokumentation über Technologien, warum, welche (Grundsätzlich fertig definiert)
+3. Projekt weit genug um Programmieren zu beginnen
+
+Tristan
+1. P2, P3, P3b analysiert
+2. Changes von matthew reviewed
+
+Tim K
+1. T3 gearbeit, manche Punkte noch offen
+2. Aufsetzten von Rulesets in Microservice Repos (Main branch protection)
+3. Verification von GitHub Education, um GitHub Actions verwenden zu können
+
+Tim N
+1. T2 improvement gearbeitet
+2. P2 durchgelesen
+3. Pull requests
+
+David
+1. Pull requests reviewed (T2, T3)
+2. T1 improved
+
+Ziel nächste Woche (18. Dezember 2026):
+T3 fertig machen
+Mit programmieren beginnen
+Datenmodelle feststellen
+API Contracts definieren
+Aufgabenaufteilung beim Programmieren
