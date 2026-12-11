@@ -13,7 +13,7 @@ Menschen sind fehleranfällig, daher ist die Reduzierung des manuellen Arbeitsau
 **In der Fallstudie:** Zu viele Prozesse wurden manuell durchgeführt, was zu langen Wartezeiten bei der Bereitstellung und der Behebung von Fehlern führte. Durch die Einführung einer geeigneten CI/CD-Pipeline und strenger automatisierter Tests konnten Funktionen und Fehlerbehebungen schneller geprüft und bereitgestellt werden, wodurch sich die Deployment-Interval von halbjährlich auf wöchentlich verkürzten.
 
 #### 3. Lean
-Dieses Prinzip bedeutet, dass die Software zuverlässig ist und eine kontinuierliche Verbesserung sowie die Ausrichtung auf langfristige Ziele ermöglicht. Die Pipeline ist robust genug, um herauszufinden, was im System funktioniert und was nicht.
+Lean bedeutet, Prozesse möglichst effizient und schlank zu gestalten, indem der Fokus auf Aktivitäten gelegt wird, die einen tatsächlichen Mehrwert schaffen. Ziel ist es, unnötige Komplexität, Wartezeiten und Ressourcenverschwendung zu reduzieren sowie durch kontinuierliche Verbesserung die Effizienz und Qualität der Prozesse zu steigern.
 
 **In der Fallstudie:** Die Testverfahren waren unzureichend und viele Prozesse waren überlastet, was die Zuverlässigkeit und die Möglichkeiten zur Verbesserung der Software beeinträchtigte und somit zu einer mangelnden Schlankheit des Systems führte. Nach der DevOps-Transformation, die mit einer konsequenten Verbesserung der Testverfahren, der Automatisierung und des Informationsaustauschs sowie vor allem mit kontinuierlicher Verbesserung einherging, wurde die "Lean"-heit des Systems erheblich gesteigert.
 
