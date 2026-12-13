@@ -8,7 +8,7 @@ Team meeting files led by me on that day are in [Dokumentation/meeting_documenta
 
 ---
 
-## Day 1 – 2026-11-16
+## Day 1 – 13.11.2026
 
 | Time          | Duration        | Location   |
 |---------------|:---------------:|------------|
@@ -61,12 +61,12 @@ Another problem was planning. As a team we started discussing our strategy for t
 
 ---
 
-## Day 2 – 2026-11-23
+## Day 2 – 27.11.2026
 
-| Time          | Duration        | Location            |
-|---------------|:---------------:|---------------------|
-| 08:10 – 11:40 | 4 school hours  | School TBZ          |
-| 17:30 - 19:30 | 2 Hours | Discord call (from home) |
+| Time          | Duration        | Location                 |
+|---------------|:---------------:|--------------------------|
+| 08:10 – 11:40 | 4 school hours  | School TBZ               |
+| 17:30 – 19:30 | 2 hours         | Discord call (from home) |
 
 **Tasks:** T1 – DevOps-Kultur: CALMS und The Three Ways, T2 – DevOps Prozesse
 
@@ -115,7 +115,7 @@ In T2 we looked at the difference between the classic **SDLC** and the **DevOps 
 
 ---
 
-## Day 3 – 2026-11-30
+## Day 3 – 04.12.2026
 
 | Time          | Duration        | Location   |
 |---------------|:---------------:|------------|
@@ -162,3 +162,67 @@ Another thing I noticed: while reading, I kept finding interesting side topics (
 > **What I will do differently next time:** When I set something up, I want to understand what each part means instead of just taking the default. And I want to keep asking myself "what does this mean for our project?" while reading theory, because that is when things really make sense to me.
 
 *Sources:* [T3 – Continuous Integration](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/T3_Theorie_Continuous_Integration/), [Semantic Versioning 2.0.0](https://semver.org/lang/de/), [Maven – Getting Started](https://maven.apache.org/guides/getting-started/index.html)
+
+---
+
+## Day 4 – 11.12.2026
+
+| Time          | Duration        | Location   |
+|---------------|:---------------:|------------|
+| 08:10 – 11:40 | 4 school hours  | School TBZ |
+
+**Tasks:** Analysing [P2 – Applikation 1.0](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/P2_Praxis_App_v1/), [P3 – Continuous Integration](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/P3_Praxis_CI/) and [P3b – Artefakt-Repository](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/P3b_Praxis_ArtifactRepository/), reviewing Matthew's changes, team meeting
+
+### My Goal for Today
+
+- [x] Understand what P2, P3 and P3b really ask for before we start building, and discuss it with the team, so we don't go off scope again.
+
+### What I Did and Why
+
+Today was the switch from theory to practice. Instead of starting to code right away, I decided to first read and analyse the practical tasks carefully. The reason is simple: on Day 1 and Day 2 our biggest problem was not the work itself, but that we worked on the wrong things at the wrong time. I didn't want this to happen a third time, especially now that the tasks get bigger.
+
+I tried to read P2, P3 and P3b not as separate tasks, but as one chain: P2 is the application, P3 is the pipeline that builds and tests it, and P3b publishes what P3 builds as a versioned artifact.
+
+Besides that, I reviewed the changes from Matthew. He had initialised both microservices, defined the environment and documented which technologies we use and why. Reviewing his work helped me a lot, because I now know how our project is actually set up, not only how the tasks describe it.
+
+At the end of the morning we had a team meeting where everyone shared their status. I liked that we finally did this in a structured way. Everyone said what they had done, and we agreed on clear goals for next week: finish T3, define the data models and API contracts, decide who programs what, and start programming.
+
+### What Surprised Me
+
+The biggest surprise was how much the theory from T3 suddenly helped me. When I read P3 and P3b, almost every point was something I had already learned about: continuous testing, which branch triggers the pipeline, and publishing one tested artifact instead of rebuilding it ("build once, deploy many"). On Day 3 I wrote that the topics feel like one system. Today I saw that the practical tasks are built exactly on that system. That gave me a lot more confidence than I expected.
+
+I was also surprised by one sentence in P2: that the software architecture is decisive for unit tests. At first I thought tests are just something you write after the code. But our ticket service calls the employee service (User Story 3). If the test depends on the real employee service, it cannot run on everyone's computer. So we have to think about isolation *before* we write the code, not after. This also connects to what I learned on Day 3 about the silent empty value: the dependency between the services is exactly where things can break.
+
+In the meeting I noticed how many small things a pipeline depends on that I had never thought about. Tim K had to verify GitHub Education so we can use GitHub Actions at all, and he set up rules that protect the main branch. Before today I saw CI only as "a pipeline that runs tests". Now I see that a lot of setup and team decisions have to be there first.
+
+### What I Learned
+
+- **Reading the task carefully is real work:** Analysing the tasks took time, but now I know what is expected and in which order. I think this will save us much more time later.
+- **Tests and architecture belong together:** Code that is not built to be tested in isolation is hard to test afterwards. That is why defining the API contracts between the services first makes sense to me.
+- **P3 is not "one pipeline":** We have to build and compare two variants with the same criteria (correctness, stability, traceability, runtime). I first thought the goal was just to get a pipeline running. Now I understand that the goal is to be able to explain *why* we chose our final version.
+- **A status meeting helps more than I thought:** When everyone says what they did, I see the whole project, not only my part. This is a small example of the "Sharing" and "make work visible" ideas from T1.
+
+### Problems and How I Thought About Them
+
+My main difficulty was that P2 and P3 are meant to happen at the same time. If someone builds the pipeline while the code is still changing, the pipeline might fail for reasons that are not the pipeline's fault. I was relieved that the team agreed to decide the task split for programming next week, instead of everyone just starting.
+
+I also noticed that I am still not completely sure which branches should trigger the pipeline. This depends on our branching strategy and on the protection rules for the main branch. I want to talk to Tim K about it, since he set up the rules, so I don't just guess.
+
+Looking back at Day 2, I can see a difference in how we work as a team. Back then, everyone worked on the same task without splitting it, and we only noticed it too late. Today everyone had a clear part and we planned the next week together. I think we really learned from that day.
+
+### Reflection
+
+> **What went well:** For the first time, I took the time to understand the tasks before starting. The theory from T3 made the practical tasks much easier to understand, and the team meeting gave us clear goals for next week.
+>
+> **What didn't go well:** Reading and analysing felt slow, and at the end of the day I had no "visible" result like code. I had to remind myself that understanding is also progress.
+>
+> **What I will do differently next time:** When we start programming, I want to make sure our plan (data models, API contracts, who does what) is on the Kanban board first. That way the analysis from today turns into real work without anyone being blocked.
+
+### Next Steps
+
+1. Help define the data models and API contracts between the microservices
+2. Agree on the task split for programming and put it on the Kanban board
+3. Talk to Tim K about which branches should trigger the pipeline
+4. Plan how to isolate the tests for the call from the ticket service to the employee service
+
+*Sources:* [P2 – Applikation 1.0](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/P2_Praxis_App_v1/), [P3 – Continuous Integration](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/P3_Praxis_CI/), [P3b – Artefakt-Repository](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/P3b_Praxis_ArtifactRepository/)
