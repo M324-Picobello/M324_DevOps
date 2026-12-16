@@ -62,3 +62,20 @@ Für unser kleineres Schulprojekt sollte jedoch der simplere GitHub Flow vollkom
 ### Selbstreflexion
 **Positiv:** Ich konnte mich super in das Schreiben der Dokumentation vertiefen und die Zeit raste nur so an mir vorbei.
 **Negativ:** Dadurch habe ich die Arbeit von D2 schlecht aufgeteilt, sodass Nguyen primär prüfen konnte, ob das, was ich dokumentiere, Sinn ergibt (Stichwort: schlechte Arbeitsaufteilung / mein Verschulden).
+
+# Tag 5 11.12.2026
+| Aufgabe | Status | Beschreibung | Benötigte Zeit |
+| --- | --- | --- | --- |
+| T1 Improvment | Done | Grundsätzlich wäre es eine einfache Arbeit gewesen, die Stelle, die falsch ist, zu entfernen und durch eigenes Wissen zu ersetzen (oder zu verbessern, falls nicht alles falsch ist). Leider hatte ich mit dieser simplen Aufgabe mehr Schwierigkeiten, als ich zunächst erwartet hatte. Das liegt wahrscheinlich an einer meiner Schwächen: Obwohl ich wusste, dass etwas falsch war (der Lehrer hatte es sogar ausdrücklich gesagt), fiel es mir schwer, Code bzw. in diesem Fall die Dokumentation einer Person zu verändern, deren Fähigkeiten im aktuellen Bereich ich höher einschätze als meine eigenen. | 1h |
+| PR Review | ... | ... | 30min |
+| Heimlich für die ABU-Prüfung gelernt (dank Lernjournal nicht mehr heimlich). | ... | ... | 2h |
+
+### Gedanken
+Ich muss ehrlich zugeben, dass ich heute nicht gut gearbeitet habe. Dafür möchte ich mich hiermit auch noch entschuldigen. Dennoch bereue ich es nicht, meine Prioritäten auf das Lernen für die ABU-Prüfung, die am Nachmittag stattgefunden hat, gesetzt zu haben. Entsprechend fällt leider auch mein Lernjournal heute nicht besonders gut aus, da ich weder ein Fazit noch konkrete Learnings angeben kann.
+
+### Selbstreflexion
+**Positiv:** Ich wurde für die ABU Prüfung sicherer.
+**Negativ:** Die gesamte Leistung, die ich heute im Modul erbracht habe. Ach ja, in diesem Fall ist es wohl auch negativ, dass ich manchmal zu ehrlich bin.
+
+### Thanks
+Noch einmal danke an das Team, dass ihr mir das Lernen erlaubt habt.
