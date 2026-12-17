@@ -56,3 +56,23 @@ Positiv war heute, dass ich mehr über CI und Branchenstrategien lernen konnte u
 ### Negatives
 
 Da wir uns nicht sicher waren, ob T3 jetzt am gleichen Abend noch fertig werden sollte oder ob wir noch bis nächste Woche Zeit haben, beeilten wir uns wieder und lösten unnützen Stress aus, worunter auch die Qualität des Dokuments leidete. Ausserdem arbeiteten wir nur zu zweit an der Aufgabe während der Rest des Teams an anderen Dingen arbeitete, was der Sache ebenfalls nicht half. In Zukunft sollten wir Deadlines und andere Unklarheiten rascher abklären, bevor wir uns darüber den Kopf zerbrechen.
+
+## 11. Dezember 2026
+
+### Zusammenfassung
+
+Heute arbeitete ich weiter an der Theorieaufgabe T3 und konfigurierte die zwei neuen Repositories M324_Ticket_Management_Service und M324_User_Management_Service und setzte für diese wieder Main-Branch Protection Rulesets auf, damit nicht ohne ein Review direkt auf den Main Branch gepusht werden kann, gleich wie wir auch schon auf unserem Haupt-Repo haben. Ausserdem verifizierte und "bewarb" mich bei GitHub Education, damit ich gewisse Vorteile bekomme, darunter auch ein Budget, um GitHub Actions benutzen zu können. In Zukunft werden wir diese dann auch aufsetzen müssen. Zusätzlich notierte ich auch wichtige Dinge beim Meeting am Ende, bei dem wir besprochen haben, wie weit wir heute gekommen und was unsere nächsten Schritte sind.
+
+### Gelerntes
+
+Gelernt habe ich heute, wie man sich bei GitHub Education mit seiner Studenten-ID bewirbt und dass es da viele nützliche Forteile gibt, wie zum Beispiel 3'000 GitHub kostenlose Actions-Minuten pro Monat. Heute habe ich ausserdem gelernt, dass man Repositories als "Submodules" benutzen und direkt im Main Repo verlinken kann. Ich wusste vorher nicht, dass GitHub Actions Geld kosten (wenn auch nicht wirklich viel) und dachte, dass man kostenlos zumindest ein kleines Budget hat, was leider nicht der Fall zu sein scheint. Bei uns in der Firma konnte ich noch nie mit Actions direkt arbeiten und weiss auch nicht, ob und zu welchem Ausmass diese verwendet werden.
+
+<img width="278" height="65" alt="Links" src="https://github.com/user-attachments/assets/1db7d164-889b-4271-adc9-c1e28d86612c" />
+
+### Positives
+
+Als positiv empfand ich heute, dass ich neues über GitHub lernen konnte (Links zu anderen Repos und GitHub Education) und dass wir klar-definierte Ziele gesetzt haben und wissen, womit wir als nächstes fortfahren / beginnen wollen.
+
+### Negatives
+
+Negativ war heute, dass ich leider nicht mit dem Theorieblock T3 fertig wurde und daher nächste Woche noch weiter daran arbeiten muss. Das lag teils daran, dass ich anstatt die fehlenden Punkte bearbeitet habe, noch die schon erledigten Antworten weiter verbessern wollte, was zu viel Zeit kostete.
