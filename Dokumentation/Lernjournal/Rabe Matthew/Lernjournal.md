@@ -47,3 +47,25 @@ Ich hatte Schwierigkeiten, die Submodule richtig einzurichten, damit die Microse
 ### Fazit
 
 Was das Experiment „Push“ vs. „Pull/Wait“ mit Papierbooten angeht: Wären das Experiment und die Zeitmessungen noch einige Male über einen längeren Zeitraum hinweg durchgeführt worden, hätten die Ergebnisse eher den Erwartungen entsprochen als dies tatsächlich der Fall war. Zudem gab es einige zusätzliche Faktoren, wie zum Beispiel ein Missverständnis an der letzten Station darüber, wie das Papierboot entfaltet werden sollte, was zu weiteren Verzögerungen während der „Pull/Wait“-Runde führte. Für mich ähnelte die Erfahrung eher „Push/Wait“ als „Pull/Wait“. Ansonsten habe ich meinen Teil ohne Probleme erledigt.
+
+## 11.12.2026
+
+### Positiv
+
+Die Projekte für beide Microservices wurden ordnungsgemäß initialisiert und können nun bearbeitet werden. Wir haben besprochen, welche Aufgaben als Nächstes anstehen, und uns auf die folgenden zwei entschieden:
+- Erstellung des Datenmodells für beide Services (Benutzermodell und Ticketmodell)
+- Der API-Vertrag, der zwischen beiden Services zum Einsatz kommen wird.
+
+Neben der fortlaufenden Dokumentation sind unsere Ziele für die absehbare Zukunft klar definiert.
+
+Ausserdem haben wir einige zusätzliche Technologien geklärt, die im Projekt zum Einsatz kommen werden (Message Broker und Logging/Tracing).
+
+### Negativ
+
+Wir mussten die Wahl des Datenbankmanagementsystems überdenken, da das ursprünglich vorgesehene System nicht zum Profil und zu den Anforderungen des Projekts passte. Da noch keine Codeänderungen vorgenommen und noch keine Datenmodellierung durchgeführt worden waren, hatte diese Änderung nur einen geringen Einfluss auf den Zeitplan und die Projektressourcen.
+
+### Fazit
+
+Insgesamt haben wir weitere Fortschritte erzielt, und ich nutze bereits die bereitgestellten Tools zum Erstellen und Verwalten von Issues, Branches und Pull Requests. Mit der Kanban-Methodik bin ich von meinem Arbeitsplatz her gut vertraut, und sie erleichtert es mir erheblich, dieses Projekt zu verfolgen und zu verwalten.
+
+Ich freue mich darauf, mit der eigentlichen Programmierung der Microservices zu beginnen, und nehme mir vor, dafür zu sorgen, dass sich unsere Dokumentation im Laufe des Projekts weiter verbessert.
