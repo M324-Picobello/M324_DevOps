@@ -112,13 +112,33 @@ Wir haben mehrere Durchläufe gemacht einmal mit **Pull** und einmal mit **Pull 
 Wir haben einige Punkte angeschaut und haben festgestellt das an unserem Projekt noch einiges zu verbessern gibt Vorallem in der Kultur und voransgehensweise. Ich habe in diesem Modul das erste mal gelernt das Lernjournal auch in meinem Betrieb anzuwenden. Theorie ist gut aber wenn man diese Im Betrieb anwenden kann ist es extremst hilfreich die Probleme und Kultur zu verstehen. Denn um die Kultur zu verstehen muss man die Probleme der Gründer der Kultur verstehen und sich in die Lage versetzten, denn die Gründer hatten genau die gleichen Probleme wie ich Momentan im Betrieb.
 
 
-
-
-
 ### Begriffe gelernt:
 SemVer = ist ein Standard für Versionsnummern im Format MAJOR.MINOR.PATCH, an dem man direkt erkennt, ob ein Update inkompatible Änderungen, neue Funktionen oder nur Bugfixes verbessert worden ist.
 
 
 
+## Korrektur der Theoriearbeit 04.12.2026
 
+### Heutiges Thema
+- Anfang des Projektes
+- Verbesserung der Dokumente
+
+
+### Aktivitäten
+- Verbesserung des T2 Dokumentes.
+- Team Meeting mit Lehrer
+
+### Gelerntes
+Heute habe ich mir vorgenommen T2 zu verbessern. Dafür habe ich Ai verwendet, Ich habe Claude gefragt wie anhand des Feedbacks vom Lehrer, an welchen Punkten ich noch Präzisieren muss und welche Stellen an meiner Dokumentation ungenau sind. 
+
+Das Team gespräch mit Herr Pangri hat mich persönlich bereichert. Die momentane Situation in meinem Betrieb ist nicht so ideal, vorallem nachdem ich die einen Einblick in die Konzepte und Philosophie von DevOps hatte. Die Kernfrage die Pangri zu meiner Situation gestellt hat ist will mein Team die Komunikation verbessern? Meine Situation ist wie folgt: Es gibt zwei Silos innerhalb eines Teams. Wir kommunizieren nicht, beispiel es werden Unit Test auskommentiert ohne das die Person, welche diese tests schreibt informiert wird. Diese zwei Silos entstehen, weil ein Team Extern ist und remote von Indien aus arbeitet. Das Interne ist vor ort. Herr Pangri hat vorgeschlagen ein Teamwork Workshop zu machen, jedoch meinte er es macht nur sinn wenn das Team vor Ort ist.  
+
+
+### Verbesserungen / Ideen für die Firma
+Ich bin mir sehr unsicher, ob es sinn macht die DevOps Kultur bezüglich dem Teamwork in meiner Firma weiterführen. 
+
+
+### Kritische Reflexion
+#### Betrieb
+Ich muss mich nun entscheiden wie und ob es sinn macht die DevOps ***Kultur*** probiere zu pushen. Ich halte es aber nicht sinnvoll, werde jedoch nochmals mit meinem PM sprechen bezüglich des Themas. 
 
