@@ -89,11 +89,11 @@ Eine Branchingstrategie ist die Art und Weise, wie man Git-Branches organisiert 
 
 ### Warum sind Branching-Strategien für die Versionskontrolle wichtig?
 
-Branching-Strategien sind wichtig, um eine klare Struktur zu haben. 
+Branching-Strategien sind wichtig, um eine klare Struktur zu haben. Branching Strategien reduzieren Konflikte beim Mergen und ermöglicht CI. Das Verfolgen einer guten Branching-Strategie verbessert ausserdem die Zusammenarbeit und stellt zuverlässige und qualitativ hochwertige Code Releases sicher.
 
 ### Wie beeinflussen unterschiedliche Strategien die Code-Organisation und den Arbeitsfluss in Teams?
 
-
+Branching ermöglicht Entwicklerteams die einfache Zusammenarbeit innerhalb einer zentralen Codebasis. Entwickler können einfache Änderungen von anderen Entwicklern einarbeiten, an Features zusammenarbeiten und sicherstellen, dass ihr eigener Branch nicht zu weit vom Haupt-Branch abweicht.
 
 ### Welche Branching-Strategien werden häufig verwendet, und worin unterscheiden sie sich?
 
@@ -104,24 +104,39 @@ Branching-Strategien sind wichtig, um eine klare Struktur zu haben.
 GitFlow ist einer der bekanntesten Branching Strategien.
 
 * Main: Der Haupt-Branch. Enthält den offiziellen Release und die Release-History.
-* Feature Branches: Dienen der Entwicklung neuer Features.
-* Hotfix: Kleinere aber wichtige Fixes, die meistens nach dem Release einer grösseren Version gepusht werden.
-* Bugfix: Fixes von Bugs im Main Release Branch.
+* Feature Branches: Dienen der Entwicklung neuer Features, die dann in Develop-Branches gemerged werden.
+* Develop Branch: Alle Features für einen Release werden hier gesammelt und beim Entwicklungsende in einen Release Branch gemerged.
+* Release Branch: Alle Features werden nochmal getestet und das Produkt wird für den Release vorbereitet. Wenn alles funktioniert, wird der branch released und auf Main gemerged.
 
 #### GitHub Flow
 
 ![GitHub Flow](image-4.png)
 
-GitHub Flow ist die 
+GitHub Flow wird vor allem beim Entwickeln auf GitHub verwendet und ist sehr ähnlich zum GitFlow, jedoch gibt es manche Unterschiede.
+
+1. Die Grundstruktur ist viel simpler.
+2. Features werden ohne Release branch direkt auf den Master gemerged.
+3. Ebenfalls gibt es keinen Develop Branch.
+4. Zusätzlich gibt es einen Bugfix-Branch der unabhängig vom Feature Branch genutzt wird.
+
+#### GitLab Flow
 
 ![GitLab Flow](image-5.png)
 
+GitLab Flow wird vor allem auf GitLab verwendet und besteht aus 5 bzw 6 Branchen:
 
+* Feature Branch: Gleich wie bei den anderen Flows, dient as Workspace für neue Funktionalitäten. Wenn ein Feature fertig ist, wird dieses in den Master gemerged.
+* Master Branch: In diesem Flow nicht der root-branch. Features werden zuerst in den Master gemerged, jedoch noch nicht den Usern zugespielt.
+* Staging: Dient als Testumgebung, die sehr ähnlich zur Produktionsumgebung ist. Wird ständig vom Main updated.
+* Production: Root-Branch im Flow. Der einzige Branch, der direkt auf die Produktionsumgebung deployed.
+* Hotfix: Normalerweise zwei Hotfix-Branches, zwischen Production und Staging und zwischen Staging und dem Master. Hier werden wichtige und evtl. Produktions-brechende Fehler behoben.
 
 ### Quellen
 
 1. Patel, K.: _Git Branching Strategies: A Comprehensive Guide_. https://dev.to/karmpatel/git-branching-strategies-a-comprehensive-guide-24kh
 2. GitHub Docs: _Branching strategies_. https://docs.gitlab.com/user/project/repository/branches/strategies/
+3. About GitLab: _What is GitLab Flow?_ https://about.gitlab.com/topics/version-control/what-is-gitlab-flow/
+4. git-flow next: _The "GitLab Flow" Workflow_. https://git-flow.sh/workflows/gitlab-flow/
 
 ## 5. Wie kann man Commits und Branches mit User Stories verknüpfen?
 
@@ -225,6 +240,54 @@ https://www.akros.ch/wp-content/uploads/2025/07/3.-after-rebase2.pn
 
 ## 8. Welchen Unterschied haben Mono- und Multirepo-Ansätze im Kontext von Microservices?
 
+![Mono- vs Multirepo](Untitled.png)
+
+**Unterscheide Organisation von Code:** 
+
+Im Monorepo-Ansatz werden alle Microservices in einem einzigen Repository abgelegt. Beim Multirepo-Ansatz wird wiederum für jeden Microservice ein eigenes Repository erstellt. 
+
+**Vor-/Nachteile Entwicklung und Wartung Microservices:**
+
+- **Vorteile Mono:**
+
+Ein Monorepo erlaubt für zentralisiertes Abhängigkeitsmanagement und Kontrolle über Versioning. 
+
+Man braucht ausserdem nur eine CI/CD Pipeline für alle Microservices, was einfacher zu bauen und managen ist. 
+
+Es ist auch einfacher, Änderungen gleichzeitig über mehrere Services zu machen.
+
+Genutzte Libraries können von mehreren Services gleich benutzt werden, ohne dass Code oder Abhängigkeiten dubliziert und mehrmals erstellt werden muss.
+
+- **Nachteile Mono:**
+
+Monorepos erschweren Skalierbarkeit, da grosse Repositories langsam und umständlich zu managen sind. 
+
+Alle Services in einem Repo zu haben erhöht ausserdem Komplexität und man riskiert, auf Merge Konflikte zu stossen.
+
+- **Vorteile Multi:**
+
+Jedes Team kann unabhängig an den jeweiligen Services arbeiten, ohne einander in die Quere zu kommen.
+
+Skalierbarkeit wird durch Multirepos möglich und es wird einfacher, die grösse der Repositories zu managen.
+
+Die Services werden voneinander getrennt und arbeiten unabhängig, was das Risiko von Problemen und Systemweiten Ausfälle minimiert.
+
+- **Nachteile Multi:**
+
+Abhängigkeiten werden schwieriger zu verwalten, da diese jetzt für jeden Service sepperat aufgesetzt werden müssen.
+
+Man riskiert ausserdem, dass Code zwischen den Repos dubliziert existert und Inkonsistenzen werden schwieriger einzuschränken.
+
+Während man in einem Mono-Repo einfach alle Microservices miteinander testen kann, arbeiten Microservices in Multirepos mit APIs und anderen Schnittstellen, was testen von Interaktionen zwischen den Services massiv erschwert.
+
+**Einfluss auf Skalierbarkeit, Zusammenarbeit und Abhängigkeiten zwischen Teams:**
+
+Multirepos ermöglichen einfachere Skalierbarkeit über Monorepo. Man könnte denken, dass Zusammenarbeit in Monorepos simpler ist, da Teams direkt in der gleichen Umgebung arbeiten. Jedoch kann es passieren, dass sich diese gegenseitig "Auf die Füsse treten" und Merge-Konflikte können deswegen häufiger werden. Wie schon bei den Vergleichen gesagt sind Abhängigkeiten bei Monorepos einfacher zu nutzen, da diese nur ein einziges mal aufgesetzt werden müssen.
+
+**Quellen**
+
+1. abp: _Microservice Solution: Mono-repo vs Multiple Repository Approaches_. https://abp.io/docs/latest/solution-templates/microservice/mono-repo-vs-multiple-repository-approaches
+
 ## 9. Was ist ein Artifact-Repository, und welche Aufgaben erfüllt es?
 
 **Rolle:** Ein Artifact-Repository speichert die Ergebnisse von Builds versioniert an einem zentralen Ort und verteilt sie [1][2]. Maven unterscheidet das **lokale** Repository (`~/.m2`) auf dem eigenen Rechner und **Remote-Repositories** wie Maven Central oder ein firmeninternes Repository [1]. Tools wie Nexus kennen drei Typen [4]:
@@ -252,8 +315,6 @@ https://www.akros.ch/wp-content/uploads/2025/07/3.-after-rebase2.pn
 3. GitHub Docs: _Store and share data_. https://docs.github.com/en/actions/tutorials/store-and-share-data
 4. Sonatype: _Repository Types_. https://help.sonatype.com/en/repository-types.html
 5. Docker Docs: _Docker Hub_. https://docs.docker.com/docker-hub/
-
-
 
 ## KI-Nachweis
 KI-Tool: Claude (Anthropic), Modell Claude Opus 5.5
