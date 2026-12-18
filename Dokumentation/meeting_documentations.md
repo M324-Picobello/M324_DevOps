@@ -62,3 +62,32 @@ Mit programmieren beginnen
 Datenmodelle feststellen
 API Contracts definieren
 Aufgabenaufteilung beim Programmieren
+
+### 18.12.2026 11:42
+
+Stand der Dinge:
+
+Matthew:
+1. Neue Issues koordiniert mit Teammitglieder (Datenmodelle, API Contracts und REST Endpunkte)
+2. Weitere Begründungen definiert im Applikation/Technologie Dokumentation
+
+Tristan:
+1. P2 und P3 durchgelesen und analyisiert. 
+2. User stories analysiert und Issues erstellet für Datenmodelle (Benutzer und Ticket)
+
+Tim N:
+1. P2 und P3 durchgelesen und analyisiert. 
+2. User stories analysiert und Issues für REST Endpunkte und API Contracts erstellt.
+
+David:
+1. Users stories erfasst (Mitarbeiter erfassen, Mitarbeiter auslesen, Ticket erfassen)
+2. Reviews für Arbeit von Tristan & Tim K. zur T3 durchgeführt
+
+Tim K:
+1. T3 verbessert und erweitert in zusammenarbeit mit Tristan
+
+Ziel nächste Jahr (8. Januar 2027):
+Erste User stories und Tasks angefangen für beide Mikroservices.
+Branching und Commit Strategie verfeinert, um semantisches Versioning zu ermöglichen.
+Applikation / Technologie Dokumentation fertig begründet und geschrieben.
+
