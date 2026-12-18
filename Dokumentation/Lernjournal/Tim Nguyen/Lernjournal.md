@@ -142,3 +142,28 @@ Ich bin mir sehr unsicher, ob es sinn macht die DevOps Kultur bezüglich dem Tea
 #### Betrieb
 Ich muss mich nun entscheiden wie und ob es sinn macht die DevOps ***Kultur*** probiere zu pushen. Ich halte es aber nicht sinnvoll, werde jedoch nochmals mit meinem PM sprechen bezüglich des Themas. 
 
+
+
+
+
+## 18.12.2926
+
+### Heutiges Thema
+- Anfang des Projektes
+- Erstmal Richtig das Projekt zu lesen
+
+
+### Aktivitäten
+- Verbesserung des T2 Dokumentes
+- Team Meeting mit Lehrer
+
+
+Test driven Development ist gut, da eine gruppe abhängigkeiten hat aber da durch das wir api contracts bestimmen und somit wissen wie die contracts aussehen haben wir keine abhängigkeiten.
+
+
+
+
+Shift Left = Fehlerkultur den so früh wie möglich am anfang zu tests zu machen Unit tests den je später der die fehler erkannt werden desto teurer werden exponentiel
+
+SHIFT left weil die entwicklung von links (dev) nach rechts (endkunden gehen) 
+
