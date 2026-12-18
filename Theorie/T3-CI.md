@@ -2,7 +2,7 @@
 
 ## 1. Was ist Continuous Integration (CI) und wie wird es umgesetzt?
 
-Bei CI integrieren alle Entwickler ihre Änderungen mindestens täglich in einen gemeinsamen Hauptzweig (`main`). Jede Integration wird durch einen automatischen Build mit Tests geprüft, damit Fehler sofort auffallen [1][2]. Kleine, häufige Integrationen geben schnelles Feedback und vermeiden grosse Merge-Konflikte am Sprintende [2].
+Bei CI integrieren alle Entwickler ihre Änderungen möglichst oft, idealerweise täglich, in einen gemeinsamen Hauptzweig (`main`). Jede Integration wird durch einen automatischen Build mit Tests geprüft, damit Fehler sofort auffallen [1][2]. Kleine, häufige Integrationen geben schnelles Feedback und vermeiden grosse Merge-Konflikte am Sprintende [2].
 
 **Wie wird es umgesetzt?** Die wichtigsten Praktiken laut Fowler und DORA:
 
@@ -31,7 +31,7 @@ Bei CI integrieren alle Entwickler ihre Änderungen mindestens täglich in einen
 
 #### Skalierung
 
-Continuous Integration hilft, verschiedene Bereiche im Projekt effizient zu skalieren. So können zum Beispiel Entwicklungsteams, Codebasen und Infrastruktur flexibel skaliert werden. Skalierbarkeit wird möglich, indem Abhängigkeiten zwischen einzelner Funktionen beseitigt werden.
+Continuous Integration hilft, verschiedene Bereiche im Projekt effizient zu skalieren. So können zum Beispiel Entwicklungsteams, Codebasen und Infrastruktur flexibel skaliert werden. Abhängigkeiten zwischen einzelnen Funktionen beseitigt CI nicht, es kann aber dazu beitragen, die Auswirkungen solcher Abhängigkeiten besser zu kontrollieren.
 
 #### Feedback-Loops
 
@@ -64,7 +64,7 @@ Früher wurde in einer eigenen Testphase am Ende getestet, oft manuell. Das war 
 
 ![Testpyramide](image-6.png)
 
-Unten stehen viele schnelle Unit-Tests, oben wenige langsame End-to-End-Tests. Tiefe Tests sind schnell und zeigen genau, wo ein Fehler liegt. Hohe Tests sind langsam und brüchig.
+Unten stehen viele schnelle Unit-Tests, oben wenige langsame End-to-End-Tests. Tiefe Tests sind schnell und zeigen genau, wo ein Fehler liegt. Hohe Tests sind langsam und brüchig. Trotzdem braucht es End-to-End-Tests: Nur sie prüfen, ob das ganze System aus Sicht des Nutzers zusammen funktioniert, was Unit-Tests allein nicht zeigen. Darum schreibt man wenige davon, nur für die wichtigsten Abläufe [2].
 
 **Effektivität sicherstellen:**
 
