@@ -79,3 +79,24 @@ Ich muss ehrlich zugeben, dass ich heute nicht gut gearbeitet habe. Dafür möch
 
 ### Thanks
 Noch einmal danke an das Team, dass ihr mir das Lernen erlaubt habt.
+
+# Tag 6 18.12.2026
+| Aufgabe | Status | Beschreibung | Benötigte Zeit |
+| --- | --- | --- | --- |
+| Analysiert Gelesen P2/3 | Done | ... | 1h 45min |
+| Aufgabenstellung | Done | Für das Team die Unit test vom ticketsystem ins github backlog hinzugefügt | 15min |
+| Pull Request Reviewed/Merged | Done | Primär für T3 review gemacht aber auch allgemein geschaut ob die dokumentation stimmt | 1h 45min |
+
+### Fazit
+Ich habe heute gar kein grosses Fazit oder Ähnliches. Wir haben uns heute als Team gut organisiert und mir sind zumindest keine Probleme aufgefallen. Ich würde auch sagen, dass wir nun alle Schritte vorbereitet haben und das nächste Mal grundsätzlich mit dem Schreiben von Code beginnen könnten.
+
+### Bezug zur Praxis
+Bei der Arbeit hätten wir die drei User Stories als durchführbar genug erachtet und pro Story eine Person abgestellt. Fertig. Hier im Unterich fand ich es interessant, dass vor allem Mathew, aber auch die anderen, als Erstes die Stories weiter herunterbrechen wollten und in den Sub-Issues bereits definieren wollten, welche
+Fields
+    id: unique, generated automatically
+    firstName: text, required
+    lastName: text, required
+    joinDate: date, required (e.g. 15.05.2021)
+    skillLevel: integer from 1 to 5, required
+
+das Modell genau hat. (Bei der Arbeit hätte der Programmierer, der die User Story übernimmt, es einfach selbst festlegen können.)
